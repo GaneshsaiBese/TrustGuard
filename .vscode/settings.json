@@ -1,0 +1,11 @@
+{
+  "remote.autoForwardPorts": true,
+  "remote.portsAttributes": {
+    "3000": {
+      "label": "TrustGuard HTTPS (camera test)",
+      "onAutoForward": "notify",
+      "protocol": "https",
+      "visibility": "private"
+    }
+  }
+}

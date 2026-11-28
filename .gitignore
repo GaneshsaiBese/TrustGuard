@@ -1,0 +1,23 @@
+﻿# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Local SQLite DB & Uploaded KYC Evidence
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Python & Node Build Artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
